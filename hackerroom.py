@@ -32,6 +32,14 @@ sol = Solution()
 
 #test = [[1,2],[2,5],[2,1],[1,2]]
 test = [1,5,8,6,7,8,5,9,5]
-print(test)
+#print(test)
 uniq = list(set(test))
-print(uniq)
+#print(uniq)
+
+print(min(2,5))
+a = 5
+b = 2
+if a > 2 and b > 2:
+    print('deu certo')
+else:
+    print("ja era")
